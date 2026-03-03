@@ -3,7 +3,7 @@
  * Plugin Name: Flush Cache for Search URLs
  * Description: Flushes object cache for URLs containing ?s= (WordPress search pages)
  * Version: 1.0
- * Author: Inam
+ * Author: Inam (pressable support team)
  */
 
 function flush_cache_on_search_pages() {
